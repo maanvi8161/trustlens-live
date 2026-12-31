@@ -1,8 +1,8 @@
 ## Report
 
-[Download our report](## Report
+[Download our report] ## Report
 
-[Download our report](TrustLens_Report.docx)
+[Download our report](Trust_Lens_Contribution.pdf)
 # TRUSTLENS
 
 An intelligent platform designed to help users identify potentially misleading messages, suspicious links and questionable online information.
