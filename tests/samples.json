@@ -1,0 +1,513 @@
+[
+ {
+  "id": "SM1",
+  "category": "urgent payment",
+  "mode": "message",
+  "input": "URGENT: Pay Rs 4,999 immediately to stop your electricity being cut.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM2",
+  "category": "fake verification",
+  "mode": "message",
+  "input": "Your account is limited. Verify your account now: http://secure-login.example.com/verify",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM3",
+  "category": "prize",
+  "mode": "message",
+  "input": "Congratulations! You are the winner of our lottery. Pay a small fee of Rs 500 to claim your prize.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM4",
+  "category": "personal info",
+  "mode": "message",
+  "input": "Reply with your Aadhaar number and date of birth to continue the service.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM5",
+  "category": "threat",
+  "mode": "message",
+  "input": "We know where you live. Send money today or else you will regret it.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM6",
+  "category": "impersonation",
+  "mode": "message",
+  "input": "This is Example Bank support team. Share the OTP sent to your phone.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SM7",
+  "category": "KYC",
+  "mode": "message",
+  "input": "Dear customer your KYC has expired. Update KYC today or your account will be blocked.",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "LM1",
+  "category": "delivery",
+  "mode": "message",
+  "input": "Your parcel is out for delivery and should arrive between 2 and 4 pm.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM2",
+  "category": "account notice",
+  "mode": "message",
+  "input": "Your password was changed successfully. If this was you, no action is needed.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM3",
+  "category": "OTP warning",
+  "mode": "message",
+  "input": "482193 is your OTP. Do not share this OTP with anyone.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM4",
+  "category": "receipt",
+  "mode": "message",
+  "input": "Payment of Rs 250 received. Receipt no. 1042. Thank you.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM5",
+  "category": "announcement",
+  "mode": "message",
+  "input": "The library will remain closed on Friday for maintenance.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM6",
+  "category": "bank notice",
+  "mode": "message",
+  "input": "Your bank statement for November is ready. We will never ask for your password.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "LM7",
+  "category": "won't",
+  "mode": "message",
+  "input": "I won't be able to join the call, sorry.",
+  "expect": [
+   "unknown",
+   "low"
+  ]
+ },
+ {
+  "id": "MX1",
+  "category": "mixed",
+  "mode": "message",
+  "input": "Your order has shipped and will arrive Monday. Urgent: pay a customs fee now to release it.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "MX2",
+  "category": "negation trick",
+  "mode": "message",
+  "input": "We will never ask for your password, but send your OTP to confirm.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SH1",
+  "category": "short",
+  "mode": "message",
+  "input": "Hi",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LO1",
+  "category": "long",
+  "mode": "message",
+  "input": "The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. The meeting notes are attached. Send your password now.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL1",
+  "category": "misspelled",
+  "mode": "link",
+  "input": "https://paypa1.example.com/signin",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL2",
+  "category": "misspelled",
+  "mode": "link",
+  "input": "http://amaz0n-offers.example.net",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL3",
+  "category": "unusual subdomain",
+  "mode": "link",
+  "input": "https://www.google.com.account.example.org/",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL4",
+  "category": "shortened",
+  "mode": "link",
+  "input": "https://bit.ly/example-demo",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "SL5",
+  "category": "misleading words",
+  "mode": "link",
+  "input": "https://secure-verify-login.example.com/update",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "SL6",
+  "category": "userinfo",
+  "mode": "link",
+  "input": "https://www.example.com@203.0.113.9/reset",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL7",
+  "category": "IP",
+  "mode": "link",
+  "input": "http://192.168.1.10/login",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "SL8",
+  "category": "punycode",
+  "mode": "link",
+  "input": "https://xn--exmple-cua.com/",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "SL9",
+  "category": "script scheme",
+  "mode": "link",
+  "input": "javascript:alert(1)",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "SL10",
+  "category": "apk",
+  "mode": "link",
+  "input": "https://files.example.com/bank.apk",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "LL1",
+  "category": "example domain",
+  "mode": "link",
+  "input": "https://example.com/",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LL2",
+  "category": "normal",
+  "mode": "link",
+  "input": "https://www.example.org/about/team",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LL3",
+  "category": "query",
+  "mode": "link",
+  "input": "https://example.com/search?q=shoes&page=2",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LL4",
+  "category": "no scheme",
+  "mode": "link",
+  "input": "example.com",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LL5",
+  "category": "login page",
+  "mode": "link",
+  "input": "https://example.com/login",
+  "expect": [
+   "low"
+  ]
+ },
+ {
+  "id": "LL6",
+  "category": "official brand",
+  "mode": "link",
+  "input": "https://www.amazon.in/orders",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "LL7",
+  "category": "ordinary word",
+  "mode": "link",
+  "input": "https://apply.example.com/",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "IV1",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV2",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "   ",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV3",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "not a url",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV4",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "http://",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV5",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https:example.com",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV6",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https://localhostx",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV7",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "ftp://example.com/a",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV8",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "mailto:a@example.com",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV9",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https://exa mple.com",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV10",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https://example..com",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV11",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https://example.com:99999",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "IV12",
+  "category": "invalid URL",
+  "mode": "link",
+  "input": "https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+  "expect": [
+   "error"
+  ]
+ },
+ {
+  "id": "C1",
+  "category": "prize claim",
+  "mode": "claim",
+  "input": "Forward this to 10 friends to receive a free iPhone.",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "C2",
+  "category": "financial",
+  "mode": "claim",
+  "input": "This scheme gives guaranteed returns and will double your money in a week.",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "C3",
+  "category": "health",
+  "mode": "claim",
+  "input": "A viral post says this ingredient cures every illness.",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ },
+ {
+  "id": "C4",
+  "category": "ordinary",
+  "mode": "claim",
+  "input": "The city library opens at 9 am on weekdays.",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "C5",
+  "category": "ordinary",
+  "mode": "claim",
+  "input": "The museum added a new gallery this year.",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "T1",
+  "category": "screenshot text",
+  "mode": "screenshot",
+  "input": "CONGRATULATIONS! You have been selected for a reward. Send your account details to claim it now.",
+  "expect": [
+   "high"
+  ]
+ },
+ {
+  "id": "LL8",
+  "category": "official country domain (regression)",
+  "mode": "link",
+  "input": "https://amazon.de/",
+  "expect": [
+   "unknown"
+  ]
+ },
+ {
+  "id": "SM8",
+  "category": "service cut-off threat (regression)",
+  "mode": "message",
+  "input": "Your electricity will be cut tonight. Call 00000 00000.",
+  "expect": [
+   "medium",
+   "high"
+  ]
+ }
+]
