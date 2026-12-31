@@ -1,3 +1,33 @@
+# TRUSTLENS
+
+An intelligent platform designed to help users identify potentially misleading messages, suspicious links and questionable online information.
+
+## Live Website
+[Open TRUSTLENS](https://trustlens-live.vercel.app/)
+
+## Presentation
+[View Project Presentation](./TrustLens_Final.pptx)
+
+## Technology Stack
+- Next.js
+- TypeScript
+- React
+- CSS
+
+## Features
+- Message analysis
+- Risk assessment
+- Indicators and explanations
+- Safety recommendations
+
+## Run Locally
+1. Clone this repository.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open http://localhost:3000.
+
+## Team
+TRUSTLENS Hackathon Team
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
